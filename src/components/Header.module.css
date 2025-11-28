@@ -1,0 +1,71 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.logo
+{
+    height: 100px;
+}
+
+.positionFixed
+{
+    position: fixed;
+    z-index: 10;
+}
+
+.width100
+{
+    width: 100%;
+}
+
+.flex
+{
+    display: flex;
+}
+
+.justifyBetween
+{
+    justify-content: space-between;
+}
+
+.container
+{
+    width: 70%;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+li
+{
+    list-style: none;
+    font-weight:bold;
+    font-size: 0.7em;
+}
+
+.gap20
+{
+    gap: 20px;
+}
+
+.colorDark
+{
+    color: rgb(37, 37, 37);
+}
+
+.textDecorationNone
+{
+    text-decoration: none;
+}
+
+.alignCenter
+{
+    align-items: center;
+}
+
+.bgWhite
+{
+    background-color: white;
+}

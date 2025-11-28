@@ -1,0 +1,70 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.bgBlue
+{
+    background-color: rgb(28, 154, 212);
+}
+
+.container
+{
+    max-width: 70%;
+}
+
+.flex
+{
+    display: flex;
+}
+
+.width100
+{
+    width: 100%;
+}
+
+.justifyBetween
+{
+    justify-content: space-between;
+}
+
+.justifyCenter
+{
+    justify-content: center;
+}
+
+.alignCenter
+{
+    align-items: center;
+}
+
+.container
+{
+    width: 70%;
+}
+
+.textDecorationNone
+{
+    text-decoration: none;
+}
+
+.gap20
+{
+    gap: 20px;
+}
+
+.icon
+{
+    height: 50px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.iconText
+{
+    font-size: 0.6em;
+    text-decoration: none;
+    color: white;
+}
